@@ -45,6 +45,9 @@ La cuarta incidencia a corregir sugiere que se eliminen los bloques comentados q
 La última incidencia se corresponde con la correción del return type de un método. Se sugiere que se utilice un "return type List" (más genérico) en lugar de un "return type ArrayList" (tipo más específico).
 
 
+
+
+
 ## Corrigiendo las incidencias
 
 
