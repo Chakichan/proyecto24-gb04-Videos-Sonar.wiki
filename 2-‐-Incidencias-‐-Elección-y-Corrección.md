@@ -1,5 +1,3 @@
-# INCIDENCIAS
-
 ## Incidencias a corregir.
 
 Las incidencias a corregir serán las siguientes:
