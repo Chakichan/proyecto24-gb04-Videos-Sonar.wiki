@@ -31,6 +31,11 @@ Además se habrán encontrado 113 incidencias corregidas, aunque habrán apareci
 
 
 
+
+
+
+
+
 ## Comparativa de los análisis:
 
 La comparativa de los 2 análisis se expondrá a continuación:
