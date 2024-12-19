@@ -1,0 +1,1 @@
+En este apartado se pasará a explicar todo lo relativo a las incidencias.
