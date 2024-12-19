@@ -1,4 +1,4 @@
-## Las incidencias a corregir
+## Incidencias a corregir
 
 
 ### Incidencia 1 
