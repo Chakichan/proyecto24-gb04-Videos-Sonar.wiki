@@ -24,3 +24,8 @@ Además de la vinculación con Jira, el procedimiento seguido para la práctica 
 
 *Nota* - también se ha incluido las ramas "fix/..." en el análisis de Integración Continua para un seguimiento de los cambios de la rama.
 
+![commits realizados](https://github.com/user-attachments/assets/947a3f20-2e0f-469b-86fb-c210d740b892)
+
+*Nota* - los commits de la rama "main" se corresponden con actualizaciones del archivo "main.yml".
+
+
