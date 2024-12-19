@@ -1,4 +1,4 @@
-Las incidencias a corregir serán las siguientes:
+## Las incidencias a corregir
 
 
 ### Incidencia 1 
