@@ -49,7 +49,7 @@ La última incidencia se corresponde con la correción del return type de un mé
 
 A continuación se expone el proceso de corrección de cada una de las incidencias:
 
-### INCIDENCIA 1
+### Incidencia 1
 
 Para esta bastará con cambiar el nombre del paquete "org.DBAccess" a "org.dbaccess" para cumplir con la expresión regular nombrada. En este caso el IDE realizará las actualizaciones necesarias en los ficheros para que no exista ningún fallo de compilación.
 
@@ -57,14 +57,14 @@ Para esta bastará con cambiar el nombre del paquete "org.DBAccess" a "org.dbacc
 ![Correccion1](https://github.com/user-attachments/assets/d63fb55b-0746-4fb7-9ee7-131cf33d52e3)
 
 
-### INCIDENCIA 2
+### Incidencia 2
 
 Para la corrección de esta situación bastará con definir un "logger" en la clase "VideoAccess" (importando las librerías necesarias) y sustituirlo en el lugar de una instrucción "System.out".
 
 ![Correccion2](https://github.com/user-attachments/assets/29446e33-e68f-460c-b91e-1bfa0837eecd)
 
 
-### INCIDENCIA 3
+### Incidencia 3
 
 Esta incidencia se corregirá utilizando una variable global para la clase y utilizar dicha variable al necesitar el separador.
 
@@ -72,7 +72,7 @@ Esta incidencia se corregirá utilizando una variable global para la clase y uti
 ![Correccion3](https://github.com/user-attachments/assets/4d636855-b390-4f20-a296-06b01b0b44b0)
 
 
-### INCIDENCIA 4
+### Incidencia 4
 
 En esta situación se nos pide la utilización de un return type más genérico (caso de List) en lugar de un tipo especificado (caso de Arraylist)
 
@@ -80,7 +80,7 @@ En esta situación se nos pide la utilización de un return type más genérico 
 ![Correccion4](https://github.com/user-attachments/assets/f2d9dffc-1533-467b-a654-801840e66513)
 
 
-### INCIDENCIA 5
+### Incidencia 5
 
 Para la corrección de esta última incidencia, bastará con eliminar las líneas de código comentado.
 
