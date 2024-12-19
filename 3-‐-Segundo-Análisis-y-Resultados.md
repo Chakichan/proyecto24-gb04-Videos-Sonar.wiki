@@ -36,7 +36,7 @@ Además se habrán encontrado 113 incidencias corregidas, aunque habrán apareci
 
 
 
-## Comparativa de los análisis:
+## Comparativa de los análisis
 
 La comparativa de los 2 análisis se expondrá a continuación:
 
@@ -47,6 +47,18 @@ Primer análisis:
 Segundo análisis:
 
 ![Evolución de las issues 2](https://github.com/user-attachments/assets/fe6327a3-6a2d-432e-b050-c5e0e133db4f)
+
+
+## Tareas asignadas
+
+Tras el segundo análisis, se podrá observar que las incidencias corregidas (las cuales estaban asignadas al usuario), ya no aparecerán. Sin embargo, debido a que estas correcciones han podido provocar la aparición de nuevas incidencias, se asignarán automáticamente al usuario el cual las provocó para que sean resueltas por el mismo.
+
+![Creacion de nuevas incidencias](https://github.com/user-attachments/assets/35326a8e-0bfe-47eb-a051-d96c484e45f8)
+
+![nuevas incidencias surgidas a partir de mis correcciones](https://github.com/user-attachments/assets/bc86dc15-3f32-4ad4-91c4-c5c3ab4ba593)
+
+
+
 
 
 
