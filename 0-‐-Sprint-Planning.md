@@ -23,11 +23,11 @@ Deben aparecer al menos 4 errores menos en SonarCloud.
 ### Puntos de historia o estimación: 
 5 horas. 
 ### Desglose por tareas: 
-**SUB1. Documentación:** 1 hora. Asignación: Carlos García Sánchez.
-**SUB2. Incidencia 1:** 1 hora. Asignación: Carlos García Sánchez.
-**SUB3. Incidencia 2:** 1 hora. Asignación: Carlos García Sánchez. 
-**SUB4. Incidencia 3:** 1 hora. Asignación: Carlos García Sánchez.
-**SUB5. Incidencia 4:** 1 hora. Asignación: Carlos García Sánchez.
+* **SUB1. Documentación:** 1 hora. Asignación: Carlos García Sánchez.
+* **SUB2. Incidencia 1:** 1 hora. Asignación: Carlos García Sánchez.
+* **SUB3. Incidencia 2:** 1 hora. Asignación: Carlos García Sánchez. 
+* **SUB4. Incidencia 3:** 1 hora. Asignación: Carlos García Sánchez.
+* **SUB5. Incidencia 4:** 1 hora. Asignación: Carlos García Sánchez.
 ## Componente recomendaciones. 
 ### Descripción: 
 Arreglar al menos cuatro incidencias proporcionadas por SonarCloud del repositorio de recomendaciones y la documentación del proceso. 
@@ -36,11 +36,11 @@ Deben aparecer al menos 4 errores menos en SonarCloud.
 ### Estimación: 
 5 horas. 
 ### Desglose por tareas: 
-**SUB1. Documentación:** 1 hora. Asignación: Milagros Tejado García.
-**SUB2. Incidencia 1:** 1 hora. Asignación: Milagros Tejado García.
-**SUB3. Incidencia 2:** 1 hora. Asignación: Milagros Tejado García. 
-**SUB4. Incidencia 3:** 1 hora. Asignación: Milagros Tejado García.
-**SUB5. Incidencia 4:** 1 hora. Asignación: Milagros Tejado García.
+* **SUB1. Documentación:** 1 hora. Asignación: Milagros Tejado García.
+* **SUB2. Incidencia 1:** 1 hora. Asignación: Milagros Tejado García.
+* **SUB3. Incidencia 2:** 1 hora. Asignación: Milagros Tejado García. 
+* **SUB4. Incidencia 3:** 1 hora. Asignación: Milagros Tejado García.
+* **SUB5. Incidencia 4:** 1 hora. Asignación: Milagros Tejado García.
 
 ## Componente vídeos. 
 ### Descripción: 
@@ -50,11 +50,11 @@ Deben aparecer al menos 4 errores menos en SonarCloud.
 ### Puntos de historia o estimación: 
 5 horas. 
 ### Desglose por tareas: 
-**SUB1. Documentación:** 1 hora. Asignación: Javier Chacón Milán. 
-**SUB2. Incidencia 1:** 1 hora. Asignación: Javier Chacón Milán.
-**SUB3. Incidencia 2:** 1 hora. Asignación: Javier Chacón Milán.
-### SUB4. Incidencia 3: 1 hora. Asignación: Javier Chacón Milán.
-### SUB5. Incidencia 4: 1 hora. Asignación: Javier Chacón Milán.
+* **SUB1. Documentación:** 1 hora. Asignación: Javier Chacón Milán. 
+* **SUB2. Incidencia 1:** 1 hora. Asignación: Javier Chacón Milán.
+* **SUB3. Incidencia 2:** 1 hora. Asignación: Javier Chacón Milán.
+* **SUB4. Incidencia 3:** 1 hora. Asignación: Javier Chacón Milán.
+* **SUB5. Incidencia 4:** 1 hora. Asignación: Javier Chacón Milán.
 
 ## Componente Frontend. 
 ### Descripción: 
@@ -64,8 +64,8 @@ Deben aparecer al menos 4 errores menos en SonarCloud.
 ### Puntos de historia o estimación: 
 5 horas. 
 ### Desglose por tareas: 
-**SUB1. Documentación:** 1 hora. Asignación: Nicolás Benito Benito. 
-**SUB2. Incidencia 1:** 1 hora. Asignación: Nicolás Benito Benito.
-**SUB3. Incidencia 2:** 1 hora. Asignación: Nicolás Benito Benito.
-**SUB4. Incidencia 3:** 1 hora. Asignación: Nicolás Benito Benito.
-**SUB5. Incidencia 4:** 1 hora. Asignación: Nicolás Benito Benito
+* **SUB1. Documentación:** 1 hora. Asignación: Nicolás Benito Benito. 
+* **SUB2. Incidencia 1:** 1 hora. Asignación: Nicolás Benito Benito.
+* **SUB3. Incidencia 2:** 1 hora. Asignación: Nicolás Benito Benito.
+* **SUB4. Incidencia 3:** 1 hora. Asignación: Nicolás Benito Benito.
+* **SUB5. Incidencia 4:** 1 hora. Asignación: Nicolás Benito Benito.
