@@ -1,7 +1,7 @@
 | **Nº Sprint** | 5 |
 |--------------|---|
 | **Fecha inicio** | 25/12/24 |
-| **Fecha fin** | 20/12/24 |
+| **Fecha fin** | 22/12/24 |
 | **Miembros** | - Nicolás Benito Benito  <br> - Javier Chacón Milán  <br> - Carlos García Sánchez  <br> - Milagros Tejado García |
 | **Reflexión sobre el Sprint** | La herramienta de [SonarCloud](https://www.sonarcloud.io/) permite analizar de manera **estática** el código del proyecto desde el punto de vista de seguridad, **mantenibilidad** y confiabilidad así como otros aspectos como la duplicación y cobertura del código. |
 | **Lo que salió bien** | Se pudo realizar de forma automática un análisis del código y comprobar las correcciones de tareas asignadas mediante la comparación con análisis anteriores gracias a Github Actions e Integración Continua. |
