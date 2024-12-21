@@ -1,7 +1,7 @@
 | **Nº Sprint** | 5 |
 |---------------|---|
 | **Fecha inicio** | 25/11/24 |
-| **Fecha fin** | 20/12/24 |
+| **Fecha fin** | 22/12/24 |
 | **Miembros** | - Nicolás Benito Benito  <br> - Javier Chacón Milán  <br> - Carlos García Sánchez  <br> - Milagros Tejado García |
 | **Objetivos** | Análisis estático de código con SonarCloud para un microservicio e Integración Continua. |
 | **Resultados del Sprint** | Incidencias asignadas del primer análisis corregidas exitosamente y realización del segundo análisis mediante integración continua exitosa. |
