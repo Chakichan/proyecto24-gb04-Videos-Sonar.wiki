@@ -8,4 +8,5 @@
 | **Lo que se puede mejorar** | Se podría mejorar la planificación del orden de las tareas para evitar realizar la misma tarea más de una vez debido a correcciones, cosa que se verá reflejada en el esquema de las ramas y commits (aportado de [Insights > Network](https://github.com/)). |
 | **Acciones de Mejora** | Realizar una estricta planificación de las tareas antes de trabajar en el proceso de corrección estática de código. |
 | **Lecciones Aprendidas** | Nuevas maneras de escribir código teniendo en cuenta la experiencia del análisis y posibles detecciones de incidencias que este pueda reflejar. |
-| **Opiniones del Equipo** | - La tarea ha ocupado en comparación menos tiempo que la documentación de la misma. |
+| **Opiniones del Equipo** | * La tarea ha ocupado en comparación menos tiempo que la documentación de la misma. 
+* La experiencia en la misma ayudará a agilizar mucho más este proceso en el futuro. |
